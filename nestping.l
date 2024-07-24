@@ -12,7 +12,7 @@
       V ) )
 (de ssh6 ()
    (let
-      (Now (bool (call 'bash '-c "ssh-audit -t15 -6P/home/suite/nestping/sshaudit.cfg ssh.pijul.com > /dev/null"))
+      (Now (bool (call 'bash '-c "ssh-audit -t15 -6P/home/suite/nestping/sshaudit.cfg nest.pijul.com > /dev/null"))
          Was (rc DB 'ssh6) )
       (if2 Was Now
          NIL
@@ -26,7 +26,7 @@
       (bye) ) )
 (de ssh4 ()
    (let
-      (Now (bool (call 'bash '-c "ssh-audit -t15 -4P/home/suite/nestping/sshaudit.cfg ssh.pijul.com > /dev/null"))
+      (Now (bool (call 'bash '-c "ssh-audit -t15 -4P/home/suite/nestping/sshaudit.cfg nest.pijul.com > /dev/null"))
          Was (rc DB 'ssh4) )
       (if2 Was Now
          NIL
