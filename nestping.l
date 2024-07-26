@@ -44,7 +44,7 @@
          (call
             'bash
             '-c
-            "curl --ipv6 -m15 --silent https://nest.pijul.com/tankf33der/nestping:main/SANLDXIK76PNA.BEAAA > /dev/null")
+            "curl --ipv6 -m15 --silent https://nest.pijul.com/pijul/pijul/changes > /dev/null")
          Was (rc DB 'https6))
       (if2 Was Now
          NIL
@@ -62,7 +62,7 @@
          (call
             'bash
             '-c
-            "curl --ipv4 -m15 --silent https://nest.pijul.com/tankf33der/nestping:main/SANLDXIK76PNA.BEAAA > /dev/null")
+            "curl --ipv4 -m15 --silent https://nest.pijul.com/pijul/pijul/changes > /dev/null")
          Was (rc DB 'https4))
       (if2 Was Now
          NIL
