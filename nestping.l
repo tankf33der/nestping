@@ -83,7 +83,7 @@
       (bye) ) )
 (de records ()
    (let
-      (Now (in '(bash -c "curl -m15 --silent https://nest.pijul.com/pijul/pijul/changes | htmlq -t code | head -1") (line T))
+      (Now (in '(bash -c "curl -m15 --silent https://nest.pijul.com/pijul/pijul/changes | htmlq -t code") (line T))
          Was (rc DB 'records) )
       (when (and (> (length Now) 5) (<> Now Was))
          (call 'toot 'post (pack "New record: " Now)) 
